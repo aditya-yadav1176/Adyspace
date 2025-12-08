@@ -11,8 +11,7 @@ Adyspace helps users explore beautifully designed home interiors, view completed
 ---
 
 ## 🚀 Live Demo  
-👉 **[Click Here to View Website](YOUR_GITHUB_PAGES_URL_HERE)**  
-*(Replace with your GitHub Pages link)*
+👉 **[Click Here to View Website](https://aditya-yadav1176.github.io/Adyspace/index.html)**  
 
 ---
 
